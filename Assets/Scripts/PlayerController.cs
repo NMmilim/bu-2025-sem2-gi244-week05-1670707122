@@ -5,7 +5,7 @@ public class PlayerController : MonoBehaviour
 {
     public float speed;
 
-    public float xRange = 10;
+    public float xRange = 15;
 
     public GameObject projectilePrefab;
 
